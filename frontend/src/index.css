@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .neo-button {
+    @apply px-6 py-3 border-4 border-black font-bold uppercase tracking-wider 
+           shadow-neo hover:shadow-neo-hover transition-all duration-200 
+           hover:-translate-y-1 active:translate-y-0 active:shadow-neo-sm;
+  }
+  
+  .neo-card {
+    @apply border-4 border-black shadow-neo bg-white p-6 
+           hover:shadow-neo-lg transition-all duration-200;
+  }
+  
+  .neo-input {
+    @apply border-4 border-black px-4 py-3 font-medium 
+           focus:outline-none focus:shadow-neo transition-all;
+  }
+  
+  .neo-badge {
+    @apply px-4 py-1 border-2 border-black font-bold uppercase text-sm 
+           shadow-neo-sm;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border: 2px solid black;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000;
+  border: 2px solid white;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
